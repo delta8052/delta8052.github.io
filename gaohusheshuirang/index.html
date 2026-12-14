@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高湖射水_高湖射水景观工程_高湖射水表演</title>
+<meta name="description" content="高湖射水专注高湖射水景观工程，提供高湖射水表演、音乐喷泉与大型水秀设计施工，服务城市广场与文旅项目。">
+<meta name="keywords" content="高湖射水,高湖射水景观工程,高湖射水表演,音乐喷泉,水秀">
+<link rel="canonical" href="https://www.gaohusheshui.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "高湖射水",
+  "url": "https://www.gaohusheshui.com/",
+  "description": "高湖射水专注高湖射水景观工程，提供高湖射水表演、音乐喷泉与大型水秀设计施工。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "湖州",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "sameAs": ["https://www.gaohusheshui.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#0e6f86;
+  --brand-2:#12a3a8;
+  --brand-3:#0b5064;
+  --accent:#f2a93b;
+  --ink:#12262b;
+  --ink-2:#3c585e;
+  --line:#d8e5e7;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(14,111,134,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-3);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-3),var(--brand) 55%,var(--brand-2));
+  color:#eafcfd;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.08em;
+  color:var(--brand-3);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#9ff0f2,var(--brand-2) 60%,var(--brand-3));
+  box-shadow:0 0 0 4px rgba(18,163,168,.14);
+}
+.logo small{font-size:.66rem;font-weight:600;color:var(--brand-2);letter-spacing:.18em;display:block;line-height:1;}
+.menu{display:flex;gap:.35rem;align-items:center;list-style:none;margin:0;padding:0;}
+.menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  color:var(--ink-2);display:inline-block;transition:.22s;
+}
+.menu a:hover{background:rgba(18,163,168,.12);color:var(--brand-3);}
+.menu a.active{background:var(--brand);color:#fff;}
+.nav-actions{display:flex;gap:.5rem;align-items:center;}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-weight:700;
+  border-radius:999px;padding:.55rem 1.15rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(14,111,134,.28);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-3);border:1.5px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.burger{
+  display:none;background:#fff;border:1.5px solid var(--line);border-radius:10px;
+  width:44px;height:40px;font-size:1.2rem;cursor:pointer;color:var(--brand-3);
+}
+@media(max-width:900px){
+  .burger{display:block;}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 5vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex;}
+  .menu a{width:100%;border-radius:10px;}
+  .nav-actions .btn{display:none;}
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(11,80,100,.92),rgba(12,150,158,.72)),
+    url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3.2rem,8vw,6rem) 0 clamp(3rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;
+  background:linear-gradient(to top,rgba(244,249,249,1),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2;}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin:.2rem 0 1rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffe08a;}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.14rem);opacity:.95;max-width:46ch;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.3rem 0 1.6rem;}
+.chip{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:.28rem .85rem;font-size:.84rem;color:#f0ffff;
+}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap;}
+.hero-btns .btn-primary{background:#ffe08a;color:#0b5064;box-shadow:0 8px 20px rgba(0,0,0,.18);}
+.hero-btns .btn-primary:hover{background:#fff;}
+.hero-btns .btn-ghost{background:transparent;color:#eafcfd;border-color:rgba(255,255,255,.6);}
+.hero-btns .btn-ghost:hover{background:rgba(255,255,255,.15);}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem;margin:.9rem 0 0;font-size:.9rem;}
+.hero-card dt{color:#ffe08a;font-weight:700;}
+.hero-card dd{margin:0;opacity:.95;}
+@media(max-width:880px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-card{order:-1;}
+}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats .wrap{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0;
+}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+@media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,1fr);gap:.9rem;}}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head span.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.2em;
+  color:var(--brand-2);background:rgba(18,163,168,.1);border-radius:999px;padding:.2rem .8rem;
+}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.35;margin:.7rem 0 .6rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-3);}
+
+/* 品牌故事 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.story img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+@media(max-width:880px){.story{grid-template-columns:1fr;}}
+
+/* 工程卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(18,163,168,.5);}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+.card-body p{font-size:.93rem;color:var(--ink-2);margin:.2rem 0 1rem;flex:1;}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.7rem;}
+.tag{font-size:.74rem;background:rgba(14,111,134,.09);color:var(--brand-3);border-radius:6px;padding:.15rem .5rem;}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.75rem;}
+.like-btn,.fav-btn{
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  font:inherit;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  padding:.3rem .75rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.like-btn.on{background:#e8fbfb;border-color:var(--brand-2);color:var(--brand);}
+.fav-btn.on{background:#fff6e6;border-color:var(--accent);color:#a96a00;}
+
+/* 筛选与搜索 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-pill{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.filter-pill:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.filter-pill.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1.5px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  font:inherit;font-size:.9rem;min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;}
+.search-hint{font-size:.85rem;color:var(--brand-2);margin-bottom:1rem;}
+@media(max-width:640px){.search-box{margin-left:0;width:100%;} .search-box input{flex:1;min-width:0;}}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:rgba(18,163,168,.35);
+  display:block;line-height:1;margin-bottom:.5rem;
+}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:1.25fr .75fr;gap:1.4rem;}
+@media(max-width:880px){.news{grid-template-columns:1fr;}}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.news-main img{aspect-ratio:16/9;object-fit:cover;}
+.news-main .in{padding:1.2rem 1.3rem 1.4rem;}
+.news-list{display:flex;flex-direction:column;gap:.8rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;
+  transition:.22s;
+}
+.news-item:hover{border-color:var(--brand-2);transform:translateX(4px);}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:700;}
+.news-item h3{font-size:.98rem;margin:.25rem 0 .2rem;color:var(--ink);}
+.news-item p{font-size:.86rem;color:var(--ink-2);margin:0;}
+
+/* 常见问题 */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  font-size:1rem;padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--brand-3);
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand-2);transition:.2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-item.open .faq-a{max-height:340px;}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* 联系 */
+.contact{
+  background:linear-gradient(135deg,#0b5064,#0e6f86 60%,#12a3a8);
+  color:#eafcfd;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+}
+@media(max-width:880px){.contact{grid-template-columns:1fr;}}
+.contact h2{color:#fff;margin-top:.2rem;}
+.contact p{opacity:.92;font-size:.96rem;}
+.contact ul{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.4rem;font-size:.94rem;}
+.contact li b{color:#ffe08a;margin-right:.4rem;}
+.form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:1.2rem;}
+.form label{display:block;font-size:.84rem;margin:.6rem 0 .25rem;font-weight:700;}
+.form input,.form textarea,.form select{
+  width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.92);color:var(--ink);font:inherit;font-size:.92rem;padding:.55rem .7rem;
+}
+.form textarea{min-height:88px;resize:vertical;}
+.form .btn-primary{margin-top:.9rem;width:100%;background:#ffe08a;color:#0b5064;}
+.form .btn-primary:hover{background:#fff;}
+
+/* footer */
+footer{background:#0a2b34;color:#b9d6da;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.06em;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem;}
+footer a{color:#b9d6da;}
+footer a:hover{color:#9ff0f2;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 悬浮 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(11,80,100,.35);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0a2b34;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.quote{
+  border-left:4px solid var(--brand-2);padding:.4rem 0 .4rem 1rem;
+  color:var(--ink-2);font-style:italic;background:rgba(18,163,168,.05);border-radius:0 10px 10px 0;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>高湖射水 · 城市水景与文旅水秀整体解决方案</span>
+    <span>服务热线：0572-8877 6600</span>
+  </div>
+</div>
+
+<header>
+  <nav class="wrap nav" aria-label="主导航">
+    <div class="logo">高湖射水<small>GAOHU WATER SHOW</small></div>
+    <ul class="menu" id="menu">
+      <li><a href="#home" class="active">首页</a></li>
+      <li><a href="#story">品牌故事</a></li>
+      <li><a href="#projects">工程案例</a></li>
+      <li><a href="#tech">工艺流程</a></li>
+      <li><a href="#news">行业资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">预约咨询</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="copyLink">复制链接</button>
+      <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView()">获取方案</button>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="chip">高湖射水 · 水景工程</span>
+      <h1>高湖射水，让每一片水面<em>都有表达力</em></h1>
+      <p class="lead">高湖射水是一家专注高湖射水景观工程与高湖射水表演服务的一体化品牌，围绕湖泊、广场、公园与文旅街区的水体空间，提供音乐喷泉、高压射水、水幕投影与水秀编排的整体落地能力。</p>
+      <div class="chips">
+        <span class="chip">高压高射水柱</span>
+        <span class="chip">音乐喷泉编排</span>
+        <span class="chip">水幕与灯光联动</span>
+        <span class="chip">全周期运维</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">查看高湖射水案例</a>
+        <a href="#tech" class="btn btn-ghost">了解施工流程</a>
+      </div>
+    </div>
+    <figure class="hero-card" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="高湖射水景观在湖面形成的高射水柱与灯光水雾">
+      <dl>
+        <dt>项目海拔</dt><dd>湖面标高动态适配</dd>
+        <dt>射水高度</dt><dd>15—120 米可调</dd>
+        <dt>控制系统</dt><dd>DMX512 + 音频实时分析</dd>
+      </dl>
+    </figure>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>78+</b><span>高湖射水项目落地</span></div>
+    <div class="stat"><b>120m</b><span>单柱高射水纪录</span></div>
+    <div class="stat"><b>26</b><span>城市服务半径</span></div>
+    <div class="stat"><b>12年</b><span>水秀行业经验</span></div>
+  </div>
+</div>
+
+<section id="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">BRAND STORY</span>
+      <h2>把一份看不见的水压，做成看得见的城市记忆</h2>
+      <p>高湖射水从湖泊水体特性出发，研究风荷载、水面波动、设备耐候与观演动线，让高湖射水工程既能扛住长期运行，也能在夜晚成为城市镜面。</p>
+    </div>
+    <div class="story">
+      <img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=1000&q=70" alt="高湖射水工程现场的水面与喷泉管道施工">
+      <div>
+        <h3>从一个湖，到一套系统</h3>
+        <p>高湖射水团队认为，高湖射水并非简单地把水泵架在岸边，而是一套关于水的调度系统：进水取水如何避开淤泥层，水泵变频如何匹配射水流态，喷嘴角度如何抵消侧风的偏移，灯光与水体折射如何形成完整的水雾层次。每一个环节都会直接影响高湖射水表演的观感与设备寿命。</p>
+        <p>在长期实践中，高湖射水形成了“勘察—水力计算—单元试验—整体联调—运维托管”的作业方法。针对不同水深和高程差，我们分别配置潜水式与干式泵组，并在湖岸设置检修通道与防雷接地体系，使高湖射水景观工程在汛期与冬季都能保持稳定。</p>
+        <blockquote class="quote">水的表达力，来自稳定的结构与克制的编排。高湖射水追求的不是最响，而是最合适的那一束。</blockquote>
+        <p>我们服务过的甲方包括城市广场管理方、文旅景区与商业综合体的运营团队。许多项目从方案阶段就开始与我们的工程师一起确定高湖射水表演的时长节奏，让水秀与周边人流、商业时段与节庆活动自然配合。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">PROJECTS</span>
+      <h2>高湖射水工程案例与产品组合</h2>
+      <p>按场景类型筛选，或直接搜索关键词。每项方案均由高湖射水团队提供水力参数、控制逻辑与运维建议。</p>
+    </div>
+
+    <div class="filters">
+      <button class="filter-pill on" data-filter="all">全部</button>
+      <button class="filter-pill" data-filter="lake">湖泊射水</button>
+      <button class="filter-pill" data-filter="plaza">广场水秀</button>
+      <button class="filter-pill" data-filter="show">音乐喷泉</button>
+      <button class="filter-pill" data-filter="theme">文旅夜游</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索：射水 / 音乐 / 湖面" aria-label="搜索项目">
+      </div>
+    </div>
+    <div class="search-hint" id="searchHint"></div>
+
+    <div class="cards" id="projectList">
+      <article class="card" data-cat="lake" data-key="高湖射水 湖泊 高压水柱 湖面">
+        <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=70" alt="湖面中央升起的高湖射水高压水柱景观">
+        <div class="card-body">
+          <div class="tags"><span class="tag">湖泊射水</span><span class="tag">高压</span></div>
+          <h3>湖心主秀：高射水柱阵列</h3>
+          <p>在湖心设置多组高湖射水主喷，射水高度随音乐段落逐级抬升，配合边缘环形副喷，形成由内向外的水层扩散。适合开阔湖面与远距离观景视角。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="42">♥ 喜欢 42</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="plaza" data-key="高湖射水 广场 干喷 音乐">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="城市广场夜间高湖射水表演的水雾与灯光">
+        <div class="card-body">
+          <div class="tags"><span class="tag">广场水秀</span><span class="tag">干喷</span></div>
+          <h3>广场水镜：低矮干喷与水幕</h3>
+          <p>广场铺装下埋设管沟，喷头与地面齐平，白天可通行、夜间启动高湖射水表演。低矮水柱与雾化喷头组合，营造贴近人行的互动水景。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="28">♥ 喜欢 28</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="show" data-key="高湖射水 音乐喷泉 编排 灯光">
+        <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="音乐喷泉在夜色中的高湖射水联动灯光效果">
+        <div class="card-body">
+          <div class="tags"><span class="tag">音乐喷泉</span><span class="tag">D M X</span></div>
+          <h3>音乐联动：音频实时分析喷泉</h3>
+          <p>通过音频频谱分析驱动水泵变频与灯光通道，高湖射水表演可按曲目自动编排，也可人工切换段落，兼顾日常播放与节庆专场。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="57">♥ 喜欢 57</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="theme" data-key="高湖射水 文旅 夜游 水幕投影">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="文旅夜游项目中的高湖射水水幕投影场景">
+        <div class="card-body">
+          <div class="tags"><span class="tag">文旅夜游</span><span class="tag">水幕</span></div>
+          <h3>水幕投影：可承载内容的射水平面</h3>
+          <p>以扇形水幕作为成像介质，高湖射水系统负责形成均匀的水膜厚度，使投影画面清晰稳定。适合讲述在地文化与节庆主题故事。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="35">♥ 喜欢 35</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="lake" data-key="高湖射水 生态 净水 湖体">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="高湖射水项目周边湖岸绿植与水体生态">
+        <div class="card-body">
+          <div class="tags"><span class="tag">湖泊射水</span><span class="tag">生态</span></div>
+          <h3>湖体协同：取水与水质双回路</h3>
+          <p>将高湖射水设备的取水口与湖体循环系统协同设计，避免底层淤泥吸入，同时借助水体流动改善局部富营养化，减少藻类附着对喷嘴的影响。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="21">♥ 喜欢 21</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="plaza" data-key="高湖射水 儿童 互动 戏水">
+        <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=70" alt="亲子互动区域中的高湖射水低喷水柱装置">
+        <div class="card-body">
+          <div class="tags"><span class="tag">广场水秀</span><span class="tag">互动</span></div>
+          <h3>互动戏水：可步行穿越的射水带</h3>
+          <p>采用低压短时脉冲方式控制高湖射水柱，设置红外感应触发，保障儿童穿行安全，同时形成可参与的日间生活场景。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-like="33">♥ 喜欢 33</button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tech">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">WORKFLOW</span>
+      <h2>高湖射水景观工程的五道工序</h2>
+      <p>所有项目遵循统一的技术路线，确保高湖射水表演从图纸到现场的一致性，减少返工与后期能耗浪费。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>现场勘察与测量</h3>
+        <p>测量湖底地形、水深分布、岸线高程与常年风向风速，记录周边电源与检修通道条件，为高湖射水设备布置提供基础数据。</p>
+      </div>
+      <div class="step">
+        <h3>水力计算与选型</h3>
+        <p>根据目标射水高度与柱形要求反推流量、压力与喷嘴型号，计算管道沿程损失，确定泵组功率与变频配置。</p>
+      </div>
+      <div class="step">
+        <h3>单元试验</h3>
+        <p>在厂内搭建单组高湖射水单元，验证水柱形态、雾化程度与灯珠耐压密封效果，形成可复制的标准模块。</p>
+      </div>
+      <div class="step">
+        <h3>整体联调</h3>
+        <p>现场完成管道铺设、浮体安装与控制系统布线，进行音频同步、灯光联动与安全联锁测试，输出高湖射水表演方案。</p>
+      </div>
+      <div class="step">
+        <h3>运维托管</h3>
+        <p>提供季节性启停方案、防冻排空、喷嘴除垢与远程巡检服务，让高湖射水工程在多年运行后仍保持原有水型表现。</p>
+      </div>
+    </div>
+    <div class="story" style="margin-top:2.4rem">
+      <div>
+        <h3>控制系统的三次升级</h3>
+        <p>高湖射水控制柜从最初的顺序控制，升级为可编程时间轴系统，如今支持音频实时分析与多场景预案。不同日期、不同节庆只需调用对应预案，现场操作人员即可完成整场高湖射水表演。</p>
+        <p>在安全层面，系统内置低水位保护、超压保护与紧急停机回路。一旦风速超过设定阈值，高湖射水主柱会自动回落至安全高度，避免高水柱被侧风吹散影响观演区。</p>
+        <p>此外，高湖射水团队提供设备档案与运行日志，管理人员可以回看每一次开机的能耗曲线，评估喷泉与水秀的运行经济性。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=70" alt="高湖射水控制柜与管线施工现场的技术细节">
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">NEWS</span>
+      <h2>高湖射水行业资讯与项目动态</h2>
+      <p>关注湖泊水景、夜间经济与城市公共空间更新的最新变化，分享高湖射水一线的实践观察。</p>
+    </div>
+    <div class="news">
+      <article class="news-main">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1100&q=70" alt="城市湖畔高湖射水景观夜景与观众人群">
+        <div class="in">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>从“看一眼”到“留下来”：高湖射水表演正在改变湖畔业态</h3>
+          <p>越来越多城市湖畔项目开始把高湖射水表演纳入夜间动线规划。实践中我们看到，一场稳定运行 15 分钟的高湖射水秀，能够有效延长周边商业街区的停留时间，并为餐饮与文创摊位创造新的客流高峰。</p>
+          <p>与烟花类活动相比，高湖射水表演可高频次重复，运维成本可控，且不产生烟尘残留。我们建议运营方在规划阶段就明确表演时段与观演平台位置，同时预留设备检修通道，避免后期改造影响岸线通行。</p>
+          <p>在高湖射水工程设计中，水面宽度与射水高度的比例关系直接影响视觉张力。开阔湖面适合布置高柱主秀，而收窄的水道则更适合低矮水幕与雾化效果，配合步行桥与亲水平台形成连续观演体验。</p>
+        </div>
+      </article>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>高湖射水喷嘴防堵工艺更新</h3>
+          <p>针对春夏水藻与落叶问题，新增前置滤网与反冲清洗回路，减少停机维护频次。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>湖州某文旅岛高湖射水项目完成验收</h3>
+          <p>三组 60 米主柱与环岛副喷通过联调，夜间水幕投影与周边建筑灯光实现统一时序控制。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>冬季高湖射水设备保养清单发布</h3>
+          <p>排空管道、拆洗喷嘴、检查密封与防雷接地，四项基础操作可显著延长设备使用寿命。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-18">2026年9月18日</time>
+          <h3>如何评估一场高湖射水表演的能耗</h3>
+          <p>从泵组效率、变频运行区间与灯光功率三方面拆解，为运营方提供可核对的能耗模型。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-02">2026年9月2日</time>
+          <h3>城市广场干喷与高湖射水的共存设计</h3>
+          <p>通过分区控制与水位管理，同一片场地白天可通行、夜晚可表演，提升公共空间利用率。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于高湖射水的常见问题</h2>
+      <p>点击问题展开查看。若仍有疑问，可通过下方表单直接联系高湖射水技术顾问。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q">高湖射水工程对湖体水深有具体要求吗？</button>
+        <div class="faq-a"><p>常规高湖射水主喷建议水深不低于 1.5 米，以保证取水口远离淤泥并留有足够的水下安装空间。对于浅水区域，我们采用干式泵站配合岸上管井的方式，通过独立取水仓实现稳定供水。具体方案需结合湖底地形与水位年变化幅度确定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">高湖射水表演与音乐喷泉如何实现同步？</button>
+        <div class="faq-a"><p>控制系统读取音频信号后进行频谱分析，将低、中、高频段映射为不同的射水高度、水泵频率与灯光色温。编排人员可在此基础上调整延时与段落长度，形成符合场地尺度的表演节奏。整个流程支持现场手动接管。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">大风或雷雨天气时高湖射水设备如何处理？</button>
+        <div class="faq-a"><p>系统内置风速联动与低水位保护。当风速超过设定阈值时，高射水柱自动回落并转入低矮水型；遇雷雨预警则执行停机与断电流程。设备基础与配电箱均按户外防雷标准接地，控制柜具备防水防潮设计。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">高湖射水项目从设计到交付需要多久？</button>
+        <div class="faq-a"><p>中小型广场水秀与互动戏水项目通常为 45 至 75 天；湖泊主秀涉及水下基础与浮体安装，周期约 90 至 150 天。时间还受水位窗口期、供电接入与土建移交条件影响，建议在方案阶段一并排定进度计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">后期运维成本主要包括哪些部分？</button>
+        <div class="faq-a"><p>主要包括电费、喷嘴与密封件更换、水泵检修、水质过滤耗材以及季节性保养人工。高频开启的项目可采取分时段运行策略降低能耗；低频项目则重点做好冬季排空与防冻，避免管路冻裂。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <span class="kicker" style="background:rgba(255,255,255,.18);color:#ffe08a">CONTACT</span>
+        <h2>聊聊你的湖面，我们会给出高湖射水建议方案</h2>
+        <p>无论是一次节庆临时水秀，还是长期运营的城市湖泊水景，高湖射水团队都可以围绕水体条件、观演需求与预算给出可执行的设计思路。</p>
+        <ul>
+          <li><b>方案咨询</b> 0572-8877 6600</li>
+          <li><b>邮箱</b> hello@gaohusheshui.com</li>
+          <li><b>办公地址</b> 浙江省湖州市南太湖新区水景科技园 3 号楼</li>
+          <li><b>服务时间</b> 周一至周六 09:00—18:00</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <label for="name">称呼</label>
+        <input id="name" name="name" type="text" placeholder="请输入您的姓名或单位" required>
+        <label for="scene">项目类型</label>
+        <select id="scene" name="scene">
+          <option>湖泊高射水主秀</option>
+          <option>广场音乐喷泉</option>
+          <option>文旅夜游水幕</option>
+          <option>互动戏水装置</option>
+        </select>
+        <label for="phone">联系方式</label>
+        <input id="phone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+        <label for="msg">需求描述</label>
+        <textarea id="msg" name="msg" placeholder="湖面面积、期望射水高度、开放时段等"></textarea>
+        <button type="submit" class="btn btn-primary">提交需求</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>高湖射水</h4>
+        <p style="font-size:.9rem;margin:0;color:#9fbec3">高湖射水专注湖泊与城市水体的射水景观工程，提供高湖射水表演、音乐喷泉、水幕投影与水秀运维的整体解决方案。</p>
+      </div>
+      <div>
+        <h4>业务范围</h4>
+        <ul>
+          <li><a href="#projects">湖泊射水工程</a></li>
+          <li><a href="#projects">广场水秀设计</a></li>
+          <li><a href="#projects">音乐喷泉编排</a></li>
+          <li><a href="#projects">文旅夜游水幕</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#tech">工艺流程</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>电话：0572-8877 6600</li>
+          <li>邮箱：hello@gaohusheshui.com</li>
+          <li>地址：湖州市南太湖新区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 高湖射水 版权所有</span>
+      <span>高湖射水 · 湖州 · 水景工程与表演</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* 移动端导航折叠 */
+var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',function(){
+  var open=menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open?'true':'false');
+});
+menu.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+});
+
+/* 导航高亮 */
+var links=[].slice.call(document.querySelectorAll('.menu a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+window.addEventListener('scroll',function(){
+  var y=window.scrollY+130,best=0;
+  secs.forEach(function(s,i){if(s.offsetTop<=y)best=i;});
+  links.forEach(function(a,i){a.classList.toggle('active',i===best);});
+  document.getElementById('toTop').classList.toggle('show',window.scrollY>420);
+},{passive:true});
+
+/* 回到顶部 */
+document.getElementById('toTop').addEventListener('click',function(){
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+/* Toast */
+var toastEl=document.getElementById('toast'),toastTimer=null;
+function toast(msg){
+  toastEl.textContent=msg;toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+}
+
+/* 复制链接 */
+document.getElementById('copyLink').addEventListener('click',function(){
+  var url=location.href;
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+  }else{
+    var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+    try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(t);
+  }
+});
+
+/* 点赞 */
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.like-btn');if(!b)return;
+  var base=parseInt(b.getAttribute('data-like'),10);
+  var on=b.classList.toggle('on');
+  b.textContent=(on?'♥ 已喜欢 ':'♥ 喜欢 ')+(on?base+1:base);
+  if(on)toast('感谢支持，已记录你的喜欢');
+});
+
+/* 收藏 */
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.fav-btn');if(!b)return;
+  var on=b.classList.toggle('on');
+  b.textContent=on?'★ 已收藏':'☆ 收藏';
+  toast(on?'已加入收藏清单':'已取消收藏');
+});
+
+/* 筛选 + 搜索 */
+var pills=[].slice.call(document.querySelectorAll('.filter-pill'));
+var cards=[].slice.call(document.querySelectorAll('#projectList .card'));
+var searchInput=document.getElementById('searchInput');
+var searchHint=document.getElementById('searchHint');
+var currentFilter='all';
+
+function applyFilter(){
+  var q=searchInput.value.trim().toLowerCase();
+  var visible=0;
+  cards.forEach(function(c){
+    var catOk=currentFilter==='all'||c.getAttribute('data-cat')===currentFilter;
+    var key=(c.getAttribute('data-key')+' '+c.textContent).toLowerCase();
+    var qOk=!q||key.indexOf(q)>-1;
+    var show=catOk&&qOk;
+    c.style.display=show?'flex':'none';
+    if(show)visible++;
+  });
+  searchHint.textContent=(q?'搜索“'+q+'”：':'')+'共显示 '+visible+' 项高湖射水相关方案';
+}
+pills.forEach(function(p){
+  p.addEventListener('click',function(){
+    pills.forEach(function(x){x.classList.remove('on');});
+    p.classList.add('on');
+    currentFilter=p.getAttribute('data-filter');
+    applyFilter();
+  });
+});
+searchInput.addEventListener('input',applyFilter);
+applyFilter();
+
+/* FAQ 折叠 */
+document.getElementById('faqList').addEventListener('click',function(e){
+  var q=e.target.closest('.faq-q');if(!q)return;
+  var item=q.parentElement;
+  var open=item.classList.toggle('open');
+  q.setAttribute('aria-expanded',open?'true':'false');
+});
+
+/* 表单提交 */
+document.getElementById('contactForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('name'),p=document.getElementById('phone');
+  if(!n.value.trim()){toast('请填写称呼');n.focus();return;}
+  if(!p.value.trim()){toast('请填写联系方式');p.focus();return;}
+  toast('需求已提交，高湖射水顾问将尽快联系你');
+  this.reset();
+});
+</script>
+</body>
+  </html>
